@@ -480,6 +480,7 @@ functions:
 - blueapi.gc.v1.GuaranteedCommitments/GetTermsConsentStatus
 - blueapi.gc.v1.GuaranteedCommitments/GetTermsDocument
 - blueapi.gc.v1.GuaranteedCommitments/GetUpdatedPurchasePlansBySegment
+- blueapi.gc.v1.GuaranteedCommitments/GetWavePurchaseNotification
 - blueapi.gc.v1.GuaranteedCommitments/ListAzureIntegrations
 - blueapi.gc.v1.GuaranteedCommitments/ListAzureOnboardingAccounts
 - blueapi.gc.v1.GuaranteedCommitments/ListBillingGroups
@@ -501,6 +502,7 @@ functions:
 - blueapi.gc.v1.GuaranteedCommitments/StartAzureOnboarding
 - blueapi.gc.v1.GuaranteedCommitments/UpdateAzureOnboarding
 - blueapi.gc.v1.GuaranteedCommitments/UpdateBillingGroupPurchaseNotification
+- blueapi.gc.v1.GuaranteedCommitments/UpdateWavePurchaseNotification
 - blueapi.gc.v1.GuaranteedCommitments/ValidateAzureAppInstall
 - blueapi.gc.v1.GuaranteedCommitments/ValidateBillingGroup
 - blueapi.gc.v1.GuaranteedCommitments/VerifyAwsOnboarding
