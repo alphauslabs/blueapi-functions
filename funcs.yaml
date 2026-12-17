@@ -192,6 +192,7 @@ functions:
 - blueapi.cost.v1.Cost/CreateAccountBudget
 - blueapi.cost.v1.Cost/CreateAccountBudgetAlerts
 - blueapi.cost.v1.Cost/CreateBudgetAlerts
+- blueapi.cost.v1.Cost/CreateBudgetPeriod
 - blueapi.cost.v1.Cost/CreateCalculationsSchedule
 - blueapi.cost.v1.Cost/CreateCalculatorCostModifier
 - blueapi.cost.v1.Cost/CreateCostFilters
@@ -200,6 +201,7 @@ functions:
 - blueapi.cost.v1.Cost/DeleteAccountBudget
 - blueapi.cost.v1.Cost/DeleteAccountBudgetAlerts
 - blueapi.cost.v1.Cost/DeleteBudgetAlerts
+- blueapi.cost.v1.Cost/DeleteBudgetPeriod
 - blueapi.cost.v1.Cost/DeleteCalculationsSchedule
 - blueapi.cost.v1.Cost/DeleteCalculatorCostModifier
 - blueapi.cost.v1.Cost/DeleteCostFilters
@@ -212,6 +214,7 @@ functions:
 - blueapi.cost.v1.Cost/GetAccountBudgetAlerts
 - blueapi.cost.v1.Cost/GetBreakevenPoint
 - blueapi.cost.v1.Cost/GetBudgetAlerts
+- blueapi.cost.v1.Cost/GetBudgetPeriod
 - blueapi.cost.v1.Cost/GetCalculatorConfig
 - blueapi.cost.v1.Cost/GetCostAttributes
 - blueapi.cost.v1.Cost/GetCostReduction
@@ -232,6 +235,7 @@ functions:
 - blueapi.cost.v1.Cost/ImportCurFiles
 - blueapi.cost.v1.Cost/ListAccounts
 - blueapi.cost.v1.Cost/ListBillingGroupExchangeRates
+- blueapi.cost.v1.Cost/ListBudgetPeriods
 - blueapi.cost.v1.Cost/ListCalculationPrerequisites
 - blueapi.cost.v1.Cost/ListCalculationsHistory
 - blueapi.cost.v1.Cost/ListCalculationsSchedules
@@ -258,6 +262,7 @@ functions:
 - blueapi.cost.v1.Cost/UpdateAccountBudget
 - blueapi.cost.v1.Cost/UpdateAccountBudgetAlerts
 - blueapi.cost.v1.Cost/UpdateBudgetAlerts
+- blueapi.cost.v1.Cost/UpdateBudgetPeriod
 - blueapi.cost.v1.Cost/UpdateCostFilters
 - blueapi.cost.v1.Cost/UpdatePayerAccount
 - blueapi.cover.v1.Cover/ActivateUser
