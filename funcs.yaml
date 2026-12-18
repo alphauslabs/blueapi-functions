@@ -624,6 +624,9 @@ functions:
 - blueapi.prism.v1.Prism/UpdateReportSchedule
 - blueapi.prism.v1.Prism/UpdateWorkflow
 - blueapi.prism.v1.Prism/VerifyUser
+- blueapi.survey.v1.Surveys/CreateSurveyResponse
+- blueapi.survey.v1.Surveys/ListSurveys
+- blueapi.survey.v1.Surveys/MarkSurveyPrompted
 - blueapi.vortex.v1.Vortex/CreateOrg
 - blueapi.vortex.v1.Vortex/GetUser
 - blueapi.vortex.v1.Vortex/InviteUser
